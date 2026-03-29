@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>com.gnu.bangbang</groupId>
+        <artifactId>bangbang-parent</artifactId>
+        <version>0.1.0-SNAPSHOT</version>
+    </parent>
+
+    <artifactId>bangbang-s3stream</artifactId>
+    <name>BangBang S3Stream - Reader/Writer</name>
+
+    <dependencies>
+        <dependency>
+            <groupId>com.gnu.bangbang</groupId>
+            <artifactId>bangbang-ir</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.automq</groupId>
+            <artifactId>s3stream</artifactId>
+        </dependency>
+        <!-- AutoMQ kafka-clients (표준 Kafka API + 커스텀 S3 API 포함) -->
+        <dependency>
+            <groupId>com.automq</groupId>
+            <artifactId>kafka-clients</artifactId>
+            <version>${automq.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>com.automq</groupId>
+            <artifactId>kafka-core</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>software.amazon.awssdk</groupId>
+            <artifactId>s3</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>io.netty</groupId>
+            <artifactId>netty-buffer</artifactId>
+            <version>4.1.115.Final</version>
+        </dependency>
+        <dependency>
+            <groupId>org.apache.commons</groupId>
+            <artifactId>commons-lang3</artifactId>
+            <version>3.17.0</version>
+        </dependency>
+        <dependency>
+            <groupId>org.lz4</groupId>
+            <artifactId>lz4-java</artifactId>
+            <version>1.8.0</version>
+        </dependency>
+        <dependency>
+            <groupId>org.slf4j</groupId>
+            <artifactId>slf4j-api</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.junit.jupiter</groupId>
+            <artifactId>junit-jupiter</artifactId>
+            <scope>test</scope>
+        </dependency>
+        <dependency>
+            <groupId>org.slf4j</groupId>
+            <artifactId>slf4j-simple</artifactId>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+</project>

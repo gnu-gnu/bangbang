@@ -1,0 +1,17 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Subagent Usage Monitor",
+      "type": "shell",
+      "command": "touch ~/.claude/subagent-usage.log && tail -f ~/.claude/subagent-usage.log",
+      "isBackground": true,
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "group": "monitoring"
+      },
+      "problemMatcher": []
+    }
+  ]
+}

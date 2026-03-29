@@ -1,0 +1,14 @@
+BangBang - Kafka <-> AutoMQ S3Stream Converter
+
+This product includes software developed at:
+- Apache Kafka (https://kafka.apache.org/) - Apache License 2.0
+- AutoMQ (https://github.com/AutoMQ/automq) - Apache License 2.0
+- AWS SDK for Java v2 (https://github.com/aws/aws-sdk-java-v2) - Apache License 2.0
+- Netty (https://netty.io/) - Apache License 2.0
+- picocli (https://picocli.info/) - Apache License 2.0
+- SLF4J (https://www.slf4j.org/) - MIT License
+- LZ4 Java (https://github.com/lz4/lz4-java) - Apache License 2.0
+
+AutoMQ JAR files (s3stream, kafka-core, kafka-clients) are extracted from
+the AutoMQ Docker image and installed to local Maven repository at build time.
+These are not bundled in source form; they are used as binary dependencies.
